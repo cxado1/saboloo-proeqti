@@ -1,0 +1,180 @@
+*{
+  box-sizing: border-box;
+  margin: 0;  
+  padding: 0;
+  list-style-type: none;
+  text-decoration: none;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+@font-face {
+    font-family: Archivo-Italic;
+    src: url(../fonts/Archivo-Italic-VariableFont_wdth\,wght.ttf);
+}
+@font-face {
+    font-family: Archivo;
+    src: url(../fonts/Archivo-VariableFont_wdth\,wght.ttf);
+}
+@font-face {
+    font-family: AbrilFatface;
+    src: url(../fonts/AbrilFatface-Regular.ttf);
+}
+@font-face {
+    font-family: Adamina;
+    src: url(../fonts/Adamina-Regular.ttf);
+}
+body{
+    background-color: #000000;
+}
+header{
+    padding: 16px 48px;
+    position: relative;
+}
+header ul, .forcenter{
+    width: 390px;
+}
+header ul a{
+    font-size: 20px;
+    color: #FFFFFF;
+    font-family: Archivo;
+    padding: 5px 10px;
+}
+header ul a:hover{
+    border-bottom: 1px solid #FFFFFF;
+}
+h1 a{
+    color: #FFFFFF;
+    font-size: 40px;
+    font-family: AbrilFatface;
+    font-weight: 200;
+}
+.icons{
+    width: 164px;
+}
+.forcenter.flex{
+    justify-content: flex-end;
+}
+.cover{
+    margin-top: 22px;
+}
+.cover img{
+    width: 100%;
+}
+.saatebi{
+    padding: 74px 52px 74px 72px;
+}
+.watch{
+    width: 45%;
+    position: relative;
+}
+.watch img{
+    width: 100%;
+}
+.second{
+    margin-top: 100px;
+}
+.discount{
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    bottom: 44px;
+    font-family: Adamina;
+    font-size: 40px;
+    color: #FFFFFF;
+}
+h2{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-family: AbrilFatFace;
+    margin: 44px 0 26px 0;
+    text-align: center;
+    font-weight: 400;
+}
+.third{
+    margin-top: 40px;
+}
+.fourth{
+    margin-top: 48px;
+}
+.email{
+    width: 380px;
+}
+.email .flex{
+    border-bottom: 1px solid #FAF3F3;
+    padding-bottom: 4px;
+    margin-bottom: 32px;
+}
+.email input{
+    padding: 14px;
+    font-size: 24px;
+    font-family: Adamina;
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    outline: none;
+    color: #FFF8F8;
+}
+.email input::placeholder{
+    color: #FFF8F8;
+}
+.email img{
+    width: 28px;
+}
+h3 a{
+   color: #FFF8F8;
+   font-size: 48px;
+   font-family: Adamina;
+   font-weight: 400;
+}
+.info h4{
+    color: #FFF8F8;
+    font-size: 20px;
+    font-family: Adamina;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+.info a{
+    color: #FFF8F8;
+    font-size: 20px;
+    font-family: Adamina;
+    font-weight: 400;
+}
+.info li{
+    margin-bottom: 10px;
+}
+footer.flex{
+    align-items: flex-start;
+    padding: 0 202px 0 138px;
+}
+.collections{
+    width: 1154px;
+    height: 706px;
+    background-color: #000000;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    z-index: 10;
+    display: none;
+}
+.collections a{
+    color: #FEF3F3;
+    font-size: 24px;
+    font-family: Adamina;
+}
+.flex h5{
+    color: #FEF3F3;
+    font-family: Adamina;
+    font-size: 32px;
+    font-weight: 400;
+}
+.shop a{
+    color: #FEF3F3;
+    font-family: Adamina;
+    font-size: 36px;
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
